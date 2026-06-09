@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#cdb4db,#ffc8dd,#ffafcc);
+    min-height: 100vh;
+    color: #333;
+}
+
+.page {
+    display: none;
+    padding: 40px;
+    text-align: center;
+}
+
+.page.active {
+    display: block;
+}
+
+.animated-title {
+    font-size: 3rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+.menu {
+    display: grid;
+    gap: 25px;
+    max-width: 300px;
+    margin: auto;
+}
+
+.menu button {
+    padding: 25px;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    border: none;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    transform: scale(1.1);
+}
+
+.input-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+input, textarea {
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+}
+
+textarea {
+    width: 60%;
+    height: 100px;
+}
+
+button {
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: none;
+    background: #ffafcc;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffc8dd;
+}
+
+.back {
+    margin-top: 40px;
+    background: #bde0fe;
+}
+
+#timerDisplay {
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 30px;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+}
+
+.task-done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.note {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 12px;
+    width: 70%;
+}
+.chat-box {
+    background: white;
+    width: 70%;
+    height: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 12px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.user-msg {
+    margin: 8px 0;
+    padding: 8px;
+    background: #ffc8dd;
+    border-radius: 8px;
+}
+
+.bot-msg {
+    margin: 8px 0;
+    padding: 8px;
+    background: #bde0fe;
+    border-radius: 8px;
+}
